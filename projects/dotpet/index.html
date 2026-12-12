@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>像素伙伴画室 · Dotpet</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #086658">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>视觉与声音设计　/　14 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>像素伙伴画室<em>Dotpet</em></h1>
+          <p>在两帧网格上绘制角色表情，预览眨眼效果并生成精灵图。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 PNG ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">选中第二帧改动眼睛，再播放预览。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span>两张 16 × 16 图层横向拼接，PNG 保留透明像素。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "dotpet",
+        ext = "png";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

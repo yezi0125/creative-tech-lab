@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>漫画拼版工坊 · Panelpress</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #b54531">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>互动叙事与影视　/　04 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>漫画拼版工坊<em>Panelpress</em></h1>
+          <p>把多张静帧排成一页漫画，调整主格、间距与阅读方向。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 PNG ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">点击画格选中，再导入本地图片，切换布局。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span>图片在浏览器中居中裁切，内置画面为构图示例。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "panelpress",
+        ext = "png";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

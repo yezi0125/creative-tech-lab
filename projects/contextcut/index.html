@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>知识库切片器 · Contextcut</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #6743bd">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>AI 应用工具　/　10 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>知识库切片器<em>Contextcut</em></h1>
+          <p>按段落切分长文，检查重叠区间并导出可追溯的语料。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 JSONL ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">缩小切片长度，比较重叠字符和片段数量。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span
+          >按 Unicode 码点切分，索引从零开始、右端不包含，非模型 token
+          数。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "contextcut",
+        ext = "jsonl";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

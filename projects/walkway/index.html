@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>无障碍路线沙盘 · Walkway</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #3456b2">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>学习与产品验证　/　18 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>无障碍路线沙盘<em>Walkway</em></h1>
+          <p>在虚拟展厅里编辑障碍与台阶，比较两条通行路线。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 JSON ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">点击地图改变通道，切换避开台阶模式。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span>四邻域最短路模拟，场地为虚构网格，不用于实际导航。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "walkway",
+        ext = "json";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

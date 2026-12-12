@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>文字对比实验室 · Typecheck</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #086658">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>视觉与声音设计　/　12 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>文字对比实验室<em>Typecheck</em></h1>
+          <p>预览界面文字，测量对比度并给出可用的前景色。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 CSS ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">调整文字颜色，再应用建议色。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span>依据 WCAG 2.2 的不透明 sRGB 颜色计算，只判断文字对比度。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "typecheck",
+        ext = "css";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

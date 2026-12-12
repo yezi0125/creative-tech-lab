@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>声音切片台 · Waveclip</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #086658">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>视觉与声音设计　/　15 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>声音切片台<em>Waveclip</em></h1>
+          <p>从波形选择片段，试听并导出带淡入淡出的音频。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 WAV ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">调整起止位置，试听，再导出裁切结果。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span>混合为单声道 PCM16，限制导入 30 MB，解码格式取决于浏览器。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "waveclip",
+        ext = "wav";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

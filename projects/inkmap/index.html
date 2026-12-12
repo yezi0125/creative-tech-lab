@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>剧情分支体检 · Inkmap</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #b54531">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>互动叙事与影视　/　02 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>剧情分支体检<em>Inkmap</em></h1>
+          <p>找出互动小说里走不到的章节、断开的选项和无法结束的循环。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 JSON ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">将「渡口」的去向改成「山顶」，再从寨门开始试玩。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span>双向可达性分析，14 个章节以内显示简图，不解释条件表达式。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "inkmap",
+        ext = "json";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

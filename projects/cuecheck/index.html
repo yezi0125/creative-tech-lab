@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>字幕校时器 · Cuecheck</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #b54531">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>互动叙事与影视　/　05 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>字幕校时器<em>Cuecheck</em></h1>
+          <p>批量移动 SRT 时间轴，检查重叠、阅读速度和越界。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 SRT ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">将偏移改成负数，观察开头字幕和重叠提示。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span>按开始时间排序，阅读速度按非空白字符计，支持毫秒精度。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "cuecheck",
+        ext = "srt";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

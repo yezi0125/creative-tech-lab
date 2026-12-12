@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>错题复习盒 · Recall</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #3456b2">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>学习与产品验证　/　16 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>错题复习盒<em>Recall</em></h1>
+          <p>按作答结果移动词卡，把难题排到最前面。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 JSON ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">翻面后标记「再练」，完成本轮后检查错题。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span>使用轮次分箱，进度保留在本次页面，可导出并恢复。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "recall",
+        ext = "json";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>中文资料检索器 · Shelf</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #6743bd">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>AI 应用工具　/　08 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>中文资料检索器<em>Shelf</em></h1>
+          <p>对本地笔记构建词频索引，解释每条结果为何命中。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 JSON ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">把查询改成「银饰」，观察命中片段和排序。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span>采用中文单字、双字和英文词的 BM25，不调用向量模型。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "shelf",
+        ext = "json";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

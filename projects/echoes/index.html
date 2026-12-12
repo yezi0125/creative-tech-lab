@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>用户访谈编码台 · Echoes</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #3456b2">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>学习与产品验证　/　19 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>用户访谈编码台<em>Echoes</em></h1>
+          <p>按自定义词表标注反馈，回看原话和主题共现。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 JSON ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">新增「展会」主题并补充访谈，查看对应原话。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span>关键词匹配，每行代表一条记录，样例为合成反馈。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "echoes",
+        ext = "json";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

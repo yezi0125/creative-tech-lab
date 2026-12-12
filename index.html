@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>Creative Tech Lab · yezi0125</title>
+  <link rel="stylesheet" href="ui.css" />
+  <style>
+    main {
+      max-width: 1520px;
+    }
+    header {
+      height: 64px;
+    }
+    .intro {
+      background: #191831;
+      color: white;
+      position: relative;
+      overflow: hidden;
+      padding: 32px 4%;
+      border-radius: 20px;
+      margin-top: 20px;
+    }
+    .intro h1 {
+      font-size: clamp(34px, 5vw, 66px);
+      margin: 8px 0;
+    }
+    .intro svg {
+      position: absolute;
+      right: 0;
+      top: -55%;
+      height: 210%;
+      width: 43%;
+      opacity: 0.8;
+    }
+    .intro div {
+      position: relative;
+      z-index: 1;
+    }
+    .intro p {
+      color: #c3bfe7;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .card {
+      display: block;
+      background: white;
+      padding: 15px;
+      border-radius: 13px;
+      border: 1px solid #e3e1e9;
+      position: relative;
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      opacity: 1;
+      border-color: var(--c);
+    }
+    .card small {
+      color: var(--c);
+      font-weight: 700;
+    }
+    .card h2 {
+      margin: 7px 0 3px;
+      font-size: 18px;
+    }
+    .card p {
+      font-size: 13px;
+      margin: 0;
+    }
+    .card span {
+      display: none;
+    }
+    nav {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin: 17px 0;
+    }
+    nav button {
+      font-size: 13px;
+      padding: 6px 14px;
+      border-radius: 25px;
+    }
+    a[hidden] {
+      display: none;
+    }
+    @media (max-width: 1160px) {
+      .cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 760px) {
+      .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .intro svg {
+        opacity: 0.32;
+      }
+      .card {
+        padding: 12px;
+      }
+      .card h2 {
+        font-size: 16px;
+      }
+    }
+    @media (max-width: 480px) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+  <body style="--c: #6843c7">
+    <main>
+      <header>
+        <a href="https://github.com/yezi0125/creative-tech-lab"
+          ><i></i>yezi0125　/　GitHub ↗</a
+        ><span>PORTFOLIO　 2026</span>
+      </header>
+      <div class="intro">
+        <div>
+          <small>20 PROJECTS　/　04 COLLECTIONS</small>
+          <h1>Creative Tech Lab</h1>
+          <p>创意技术作品集　·　交互原型与算法实验</p>
+        </div>
+        <svg viewBox="-270 -250 540 500" stroke="#b69bff" fill="none">
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(0)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(4)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(8)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(12)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(16)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(20)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(24)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(28)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(32)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(36)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(40)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(44)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(48)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(52)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(56)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(60)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(64)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(68)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(72)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(76)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(80)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(84)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(88)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(92)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(96)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(100)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(104)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(108)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(112)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(116)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(120)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(124)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(128)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(132)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(136)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(140)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(144)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(148)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(152)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(156)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(160)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(164)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(168)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(172)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(176)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(180)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(184)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(188)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(192)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(196)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(200)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(204)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(208)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(212)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(216)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(220)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(224)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(228)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(232)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(236)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(240)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(244)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(248)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(252)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(256)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(260)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(264)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(268)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(272)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(276)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(280)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(284)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(288)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(292)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(296)" />
+          <ellipse rx="184" ry="69" cx="72" transform="rotate(300)" />
+        </svg>
+      </div>
+      <nav>
+        <button class="hot">全部作品 20</button
+        ><button class="">互动叙事与影视</button
+        ><button class="">AI 应用工具</button
+        ><button class="">视觉与声音设计</button
+        ><button class="">学习与产品验证</button>
+      </nav>
+      <div class="cards">
+        <a
+          class="card"
+          data-g="0"
+          href="projects/shotline/index.html"
+          style="--c: #b54531"
+          ><small>01　/　Shotline　↗</small>
+          <h2>故事分镜台</h2>
+          <p>把中文剧本拆成镜头，按对白和动作估算时长，导出拍摄清单。</p>
+          <span>CSV ↓</span></a
+        ><a
+          class="card"
+          data-g="0"
+          href="projects/inkmap/index.html"
+          style="--c: #b54531"
+          ><small>02　/　Inkmap　↗</small>
+          <h2>剧情分支体检</h2>
+          <p>找出互动小说里走不到的章节、断开的选项和无法结束的循环。</p>
+          <span>JSON ↓</span></a
+        ><a
+          class="card"
+          data-g="0"
+          href="projects/last-train/index.html"
+          style="--c: #b54531"
+          ><small>03　/　Last Train　↗</small>
+          <h2>失物列车</h2>
+          <p>在最后一班夜车上追索另一位乘客的记忆，选择决定结局。</p>
+          <span>TXT ↓</span></a
+        ><a
+          class="card"
+          data-g="0"
+          href="projects/panelpress/index.html"
+          style="--c: #b54531"
+          ><small>04　/　Panelpress　↗</small>
+          <h2>漫画拼版工坊</h2>
+          <p>把多张静帧排成一页漫画，调整主格、间距与阅读方向。</p>
+          <span>PNG ↓</span></a
+        ><a
+          class="card"
+          data-g="0"
+          href="projects/cuecheck/index.html"
+          style="--c: #b54531"
+          ><small>05　/　Cuecheck　↗</small>
+          <h2>字幕校时器</h2>
+          <p>批量移动 SRT 时间轴，检查重叠、阅读速度和越界。</p>
+          <span>SRT ↓</span></a
+        ><a
+          class="card"
+          data-g="1"
+          href="projects/promptbench/index.html"
+          style="--c: #6743bd"
+          ><small>06　/　Promptbench　↗</small>
+          <h2>模型输出评测台</h2>
+          <p>用相同规则对照两版输出，定位具体失败项。</p>
+          <span>JSON ↓</span></a
+        ><a
+          class="card"
+          data-g="1"
+          href="projects/nodewire/index.html"
+          style="--c: #6743bd"
+          ><small>07　/　Nodewire　↗</small>
+          <h2>工作流依赖检查</h2>
+          <p>解析 ComfyUI 节点与连线，诊断依赖缺口和环路。</p>
+          <span>JSON ↓</span></a
+        ><a
+          class="card"
+          data-g="1"
+          href="projects/shelf/index.html"
+          style="--c: #6743bd"
+          ><small>08　/　Shelf　↗</small>
+          <h2>中文资料检索器</h2>
+          <p>对本地笔记构建词频索引，解释每条结果为何命中。</p>
+          <span>JSON ↓</span></a
+        ><a
+          class="card"
+          data-g="1"
+          href="projects/promptloom/index.html"
+          style="--c: #6743bd"
+          ><small>09　/　Promptloom　↗</small>
+          <h2>甜虾提示词实验室</h2>
+          <p>锁定主体与风格，为同一创意批量生成可比较的构图方案。</p>
+          <span>TXT ↓</span></a
+        ><a
+          class="card"
+          data-g="1"
+          href="projects/contextcut/index.html"
+          style="--c: #6743bd"
+          ><small>10　/　Contextcut　↗</small>
+          <h2>知识库切片器</h2>
+          <p>按段落切分长文，检查重叠区间并导出可追溯的语料。</p>
+          <span>JSONL ↓</span></a
+        ><a
+          class="card"
+          data-g="2"
+          href="projects/chromafield/index.html"
+          style="--c: #086658"
+          ><small>11　/　Chromafield　↗</small>
+          <h2>影像取色室</h2>
+          <p>从海报或照片中提取主色、像素占比和 CSS 色板。</p>
+          <span>CSS ↓</span></a
+        ><a
+          class="card"
+          data-g="2"
+          href="projects/typecheck/index.html"
+          style="--c: #086658"
+          ><small>12　/　Typecheck　↗</small>
+          <h2>文字对比实验室</h2>
+          <p>预览界面文字，测量对比度并给出可用的前景色。</p>
+          <span>CSS ↓</span></a
+        ><a
+          class="card"
+          data-g="2"
+          href="projects/orbitprint/index.html"
+          style="--c: #086658"
+          ><small>13　/　Orbitprint　↗</small>
+          <h2>参数海报机</h2>
+          <p>用曲线、重复和旋转构造系列视觉，导出可编辑的矢量海报。</p>
+          <span>SVG ↓</span></a
+        ><a
+          class="card"
+          data-g="2"
+          href="projects/dotpet/index.html"
+          style="--c: #086658"
+          ><small>14　/　Dotpet　↗</small>
+          <h2>像素伙伴画室</h2>
+          <p>在两帧网格上绘制角色表情，预览眨眼效果并生成精灵图。</p>
+          <span>PNG ↓</span></a
+        ><a
+          class="card"
+          data-g="2"
+          href="projects/waveclip/index.html"
+          style="--c: #086658"
+          ><small>15　/　Waveclip　↗</small>
+          <h2>声音切片台</h2>
+          <p>从波形选择片段，试听并导出带淡入淡出的音频。</p>
+          <span>WAV ↓</span></a
+        ><a
+          class="card"
+          data-g="3"
+          href="projects/recall/index.html"
+          style="--c: #3456b2"
+          ><small>16　/　Recall　↗</small>
+          <h2>错题复习盒</h2>
+          <p>按作答结果移动词卡，把难题排到最前面。</p>
+          <span>JSON ↓</span></a
+        ><a
+          class="card"
+          data-g="3"
+          href="projects/pitchdeck/index.html"
+          style="--c: #3456b2"
+          ><small>17　/　Pitchdeck　↗</small>
+          <h2>展会英语演练</h2>
+          <p>围绕作品介绍、试玩引导与海外观众问答练习英语表达。</p>
+          <span>TXT ↓</span></a
+        ><a
+          class="card"
+          data-g="3"
+          href="projects/walkway/index.html"
+          style="--c: #3456b2"
+          ><small>18　/　Walkway　↗</small>
+          <h2>无障碍路线沙盘</h2>
+          <p>在虚拟展厅里编辑障碍与台阶，比较两条通行路线。</p>
+          <span>JSON ↓</span></a
+        ><a
+          class="card"
+          data-g="3"
+          href="projects/echoes/index.html"
+          style="--c: #3456b2"
+          ><small>19　/　Echoes　↗</small>
+          <h2>用户访谈编码台</h2>
+          <p>按自定义词表标注反馈，回看原话和主题共现。</p>
+          <span>JSON ↓</span></a
+        ><a
+          class="card"
+          data-g="3"
+          href="projects/cohort/index.html"
+          style="--c: #3456b2"
+          ><small>20　/　Cohort　↗</small>
+          <h2>产品留存分析</h2>
+          <p>根据匿名事件计算分群留存，区分未到观察期和真实流失。</p>
+          <span>CSV ↓</span></a
+        >
+      </div>
+      <footer>
+        <span>AI 辅助开发　·　内置样例均为演示内容　·　文件仅在本地处理</span
+        >YEZI0125
+      </footer>
+    </main>
+    <script>
+      document.querySelectorAll("button").forEach(
+        (b, i) =>
+          (b.onclick = () => {
+            document
+              .querySelectorAll("button")
+              .forEach((a) => a.classList.toggle("hot", a === b));
+            document
+              .querySelectorAll(".card")
+              .forEach(
+                (a) => (a.hidden = i !== 0 && Number(a.dataset.g) !== i - 1),
+              );
+          }),
+      );
+    </script>
+  </body>
+</html>

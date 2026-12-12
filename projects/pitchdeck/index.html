@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>展会英语演练 · Pitchdeck</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #3456b2">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>学习与产品验证　/　17 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>展会英语演练<em>Pitchdeck</em></h1>
+          <p>围绕作品介绍、试玩引导与海外观众问答练习英语表达。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 TXT ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">改写英文回答，查看要点反馈与下一道问题。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span>按关键词组检查覆盖，不判断语法和口音。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "pitchdeck",
+        ext = "txt";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

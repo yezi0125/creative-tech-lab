@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>影像取色室 · Chromafield</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #086658">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>视觉与声音设计　/　11 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>影像取色室<em>Chromafield</em></h1>
+          <p>从海报或照片中提取主色、像素占比和 CSS 色板。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 CSS ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">导入一张图片，修改聚类数量，查看主色排序。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span>在缩略图上做 RGB 空间 K-means，透明区域合成到白底。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "chromafield",
+        ext = "css";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>产品留存分析 · Cohort</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #3456b2">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>学习与产品验证　/　20 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>产品留存分析<em>Cohort</em></h1>
+          <p>根据匿名事件计算分群留存，区分未到观察期和真实流失。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 CSV ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">修改统计截止日期，或添加重复访问记录。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span>按首次出现日期分组，以 UTC 自然日去重。样例为模拟事件。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "cohort",
+        ext = "csv";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

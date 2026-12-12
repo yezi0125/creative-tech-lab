@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>甜虾提示词实验室 · Promptloom</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #6743bd">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>AI 应用工具　/　09 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>甜虾提示词实验室<em>Promptloom</em></h1>
+          <p>锁定主体与风格，为同一创意批量生成可比较的构图方案。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 TXT ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">勾选要保留的字段，生成三组变体。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span>模板组合工具，按候选词组合生成文本，不能生成图像。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "promptloom",
+        ext = "txt";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>故事分镜台 · Shotline</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #b54531">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>互动叙事与影视　/　01 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>故事分镜台<em>Shotline</em></h1>
+          <p>把中文剧本拆成镜头，按对白和动作估算时长，导出拍摄清单。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 CSV ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">试着给某行加上「特写」并调整语速。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span>按行和关键词识别景别，时长为规则估计。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "shotline",
+        ext = "csv";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

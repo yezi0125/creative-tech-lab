@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>参数海报机 · Orbitprint</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #086658">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>视觉与声音设计　/　13 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>参数海报机<em>Orbitprint</em></h1>
+          <p>用曲线、重复和旋转构造系列视觉，导出可编辑的矢量海报。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 SVG ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">更换标题、线条数量和旋转步长。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span>导出 SVG 保留文字对象，字体显示取决于本地环境。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "orbitprint",
+        ext = "svg";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

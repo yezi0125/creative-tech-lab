@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>工作流依赖检查 · Nodewire</title>
+  <link rel="stylesheet" href="../../ui.css" />
+  <body style="--c: #6743bd">
+    <main>
+      <header>
+        <a href="../../index.html"><i></i>Creative Tech Lab</a
+        ><span>AI 应用工具　/　07 </span>
+      </header>
+      <div class="row hero">
+        <div>
+          <h1>工作流依赖检查<em>Nodewire</em></h1>
+          <p>解析 ComfyUI 节点与连线，诊断依赖缺口和环路。</p>
+        </div>
+        <div class="buttons">
+          <button id="reset">重置</button
+          ><button class="hot" id="save">导出 JSON ↓</button>
+        </div>
+      </div>
+      <section>
+        <aside>
+          <div id="controls"></div>
+          <div class="buttons" id="actions"></div>
+          <p class="hint">试着删除一个被引用的节点，检查断边报告。</p>
+        </aside>
+        <article>
+          <p role="alert" id="err"></p>
+          <div id="out"></div>
+        </article>
+      </section>
+      <footer>
+        <span
+          >兼容常见 API 字典和工作流节点数组，未检查模型文件或端口类型。</span
+        ><a href="../../index.html">← 返回作品集</a>
+      </footer>
+    </main>
+    <script>
+      const slug = "nodewire",
+        ext = "json";
+    </script>
+    <script src="../../ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
